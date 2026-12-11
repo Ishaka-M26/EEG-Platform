@@ -3,6 +3,9 @@
 # EEG Platform
 
 A custom multichannel EEG acquisition platform for exploring real-time EEG processing and closed-loop neurotechnology.
+<p align="center">
+  <img src="docs/images/eeg-frontend-pcb2.jpg" width="450">
+</p>
 
 ## Demo: Real-Time Blink Detection
 
